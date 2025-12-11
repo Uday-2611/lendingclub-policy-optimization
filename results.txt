@@ -1,0 +1,6 @@
+Policy Agreement: 18.73%
+DL Policy Value: $-213,397,911.23
+RL Policy Value: $4,395,307.61
+Max Possible Value: $218,529,015.34
+DL Deny/RL Approve Cases: 0
+DL Approve/RL Deny Cases: 121852
